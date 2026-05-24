@@ -152,3 +152,7 @@ cython_debug/
 *.njsproj
 *.sln
 *.sw?
+
+# Dataset files
+*.csv
+
